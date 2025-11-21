@@ -27,6 +27,7 @@ npm run dev
 
 4 -  Link do deploy
 
+https://leozin0908.github.io/globalFW/
 
 5- Link do repositório.
 
