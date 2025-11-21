@@ -19,3 +19,4 @@ Não Possuem.
 git clone https://github.com/Leozin0908/globalFW.git
 cd globalFW
 npm install
+npm start
