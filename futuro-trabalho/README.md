@@ -16,11 +16,19 @@ Não Possuem.
 
 3 - Instalação do projeto, passo-a-passo.
 
-git clone https://github.com/Leozin0908/globalFW.git
-cd globalFW
+Abra seu terminal (Terminal do VS Code).
+npm create vite@latest futuro-trabalho
+cd futuro-trabalho
 npm install
-npm start
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
 npm run dev
 
+
 4 -  Link do deploy
+
+
+5- Link do repositório.
+
+https://github.com/Leozin0908/globalFW
 
