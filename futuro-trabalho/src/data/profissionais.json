@@ -1,0 +1,7322 @@
+[
+  {
+    "id": 1,
+    "nome": "Rafael Silva",
+    "foto": "https://randomuser.me/api/portraits/men/73.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Profissional especializado em product manager com mais de 6 anos de experiência no mercado de gestão.",
+    "localizacao": "São Paulo/SP",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Product Manager Senior",
+        "inicio": "2023-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Product Manager",
+        "inicio": "2019-02",
+        "fim": "2022-02",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UFRJ",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-1"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-1.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "IA"
+    ],
+    "hobbies": [
+      "Leitura",
+      "Programação",
+      "Games"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Isabela Santos",
+    "foto": "https://randomuser.me/api/portraits/women/72.jpg",
+    "cargo": "Engenheiro de Software",
+    "resumo": "Profissional especializado em engenheiro de software com mais de 7 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Engenheiro de Software Senior",
+        "inicio": "2022-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Engenheiro de Software",
+        "inicio": "20110-03",
+        "fim": "2021-03",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UNICAMP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Engenheiro",
+        "link": "https://github.com/projeto-2"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-2.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Engenheiro",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "Machine Learning"
+    ],
+    "hobbies": [
+      "Programação",
+      "Games",
+      "Yoga"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Gustavo Oliveira",
+    "foto": "https://randomuser.me/api/portraits/men/75.jpg",
+    "cargo": "UX/UI Designer",
+    "resumo": "Profissional especializado em ux/ui designer com mais de 8 anos de experiência no mercado de design.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Flexibilidade",
+      "Foco",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio",
+        "cargo": "UX/UI Designer Senior",
+        "inicio": "2023-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "UX/UI Designer",
+        "inicio": "20111-04",
+        "fim": "2022-04",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "PUC",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX/UI",
+        "link": "https://github.com/projeto-3"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-3.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX/UI",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Blockchain"
+    ],
+    "hobbies": [
+      "Games",
+      "Yoga",
+      "Viagens"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Fernanda Costa",
+    "foto": "https://randomuser.me/api/portraits/women/74.jpg",
+    "cargo": "Data Scientist",
+    "resumo": "Profissional especializado em data scientist com mais de 9 anos de experiência no mercado de dados.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Foco",
+      "Empatia",
+      "Proatividade",
+      "Paciência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Data Scientist Senior",
+        "inicio": "2022-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "StartupX",
+        "cargo": "Data Scientist",
+        "inicio": "2018-05",
+        "fim": "2021-05",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "ITA",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-4"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-4.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Big Data"
+    ],
+    "hobbies": [
+      "Yoga",
+      "Viagens",
+      "Fotografia"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Julia Ferreira",
+    "foto": "https://i.pravatar.cc/400?img=5",
+    "cargo": "Marketing Digital",
+    "resumo": "Profissional especializado em marketing digital com mais de 10 anos de experiência no mercado de marketing.",
+    "localizacao": "Curitiba/PR",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StartupX",
+        "cargo": "Marketing Digital Senior",
+        "inicio": "2023-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "WebLabs",
+        "cargo": "Marketing Digital",
+        "inicio": "2019-06",
+        "fim": "2022-06",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UFMG",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Marketing",
+        "link": "https://github.com/projeto-5"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-5.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Marketing",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "Arquitetura de Sistemas"
+    ],
+    "hobbies": [
+      "Viagens",
+      "Fotografia",
+      "Música"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Tatiana Mendes",
+    "foto": "https://randomuser.me/api/portraits/women/76.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Profissional especializado em devops engineer com mais de 11 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Brasília/DF",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebLabs",
+        "cargo": "DevOps Engineer Senior",
+        "inicio": "2022-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "InfraTech",
+        "cargo": "DevOps Engineer",
+        "inicio": "20110-07",
+        "fim": "2021-07",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "USP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - DevOps",
+        "link": "https://github.com/projeto-6"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-6.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação DevOps",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "hobbies": [
+      "Fotografia",
+      "Música",
+      "Futebol"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Marcelo Gomes",
+    "foto": "https://i.pravatar.cc/400?img=7",
+    "cargo": "Frontend Developer",
+    "resumo": "Profissional especializado em frontend developer com mais de 12 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Salvador/BA",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Organização",
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InfraTech",
+        "cargo": "Frontend Developer Senior",
+        "inicio": "2023-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Frontend Developer",
+        "inicio": "20111-08",
+        "fim": "2022-08",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UFRJ",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Frontend",
+        "link": "https://github.com/projeto-7"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-7.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Frontend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "DevOps"
+    ],
+    "hobbies": [
+      "Música",
+      "Futebol",
+      "Ciência"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Reinaldo Martins",
+    "foto": "https://i.pravatar.cc/400?img=8",
+    "cargo": "QA Engineer",
+    "resumo": "Profissional especializado em qa engineer com mais de 13 anos de experiência no mercado de qualidade.",
+    "localizacao": "Recife/PE",
+    "area": "Qualidade",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "QA Engineer Senior",
+        "inicio": "2022-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em qualidade"
+      },
+      {
+        "empresa": "MarketingHub",
+        "cargo": "QA Engineer",
+        "inicio": "2018-09",
+        "fim": "2021-09",
+        "descricao": "Experiência prática em qualidade"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UNICAMP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - QA",
+        "link": "https://github.com/projeto-8"
+      },
+      {
+        "titulo": "Plataforma Qualidade",
+        "link": "https://exemplo-8.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação QA",
+      "Profissional Certificado",
+      "Especialista em Qualidade"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Growth Hacking"
+    ],
+    "hobbies": [
+      "Futebol",
+      "Ciência",
+      "Culinária"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Giovanna Pereira",
+    "foto": "https://i.pravatar.cc/400?img=9",
+    "cargo": "Business Analyst",
+    "resumo": "Profissional especializado em business analyst com mais de 14 anos de experiência no mercado de gestão.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Business Analyst Senior",
+        "inicio": "2023-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Business Analyst",
+        "inicio": "2019-10",
+        "fim": "2022-10",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "PUC",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Business",
+        "link": "https://github.com/projeto-9"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-9.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Business",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "Segurança"
+    ],
+    "hobbies": [
+      "Ciência",
+      "Culinária",
+      "Filmes"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Patrícia Rocha",
+    "foto": "https://i.pravatar.cc/400?img=10",
+    "cargo": "Backend Developer",
+    "resumo": "Profissional especializado em backend developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Manaus/AM",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade",
+      "Foco"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Backend Developer Senior",
+        "inicio": "2022-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Backend Developer",
+        "inicio": "20110-11",
+        "fim": "2021-11",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "ITA",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Backend",
+        "link": "https://github.com/projeto-10"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-10.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Backend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "GraphQL"
+    ],
+    "hobbies": [
+      "Culinária",
+      "Filmes",
+      "Podcasts"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Eduardo Alves",
+    "foto": "https://i.pravatar.cc/400?img=11",
+    "cargo": "Product Designer",
+    "resumo": "Profissional especializado em product designer com mais de 6 anos de experiência no mercado de design.",
+    "localizacao": "Goiânia/GO",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Flexibilidade",
+      "Foco",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Product Designer Senior",
+        "inicio": "2023-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Product Designer",
+        "inicio": "20111-01",
+        "fim": "2022-01",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UFMG",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-11"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-11.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Testing"
+    ],
+    "hobbies": [
+      "Filmes",
+      "Podcasts",
+      "Meetups"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Douglas Souza",
+    "foto": "https://i.pravatar.cc/400?img=12",
+    "cargo": "Data Analyst",
+    "resumo": "Profissional especializado em data analyst com mais de 7 anos de experiência no mercado de dados.",
+    "localizacao": "Belém/PA",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Data Analyst Senior",
+        "inicio": "2022-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "Data Analyst",
+        "inicio": "2018-02",
+        "fim": "2021-02",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "USP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-12"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-12.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Cloud Computing"
+    ],
+    "hobbies": [
+      "Podcasts",
+      "Meetups",
+      "Open Source"
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Thiago Carvalho",
+    "foto": "https://i.pravatar.cc/400?img=13",
+    "cargo": "SEO Specialist",
+    "resumo": "Profissional especializado em seo specialist com mais de 8 anos de experiência no mercado de marketing.",
+    "localizacao": "São Paulo/SP",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "SEO Specialist Senior",
+        "inicio": "2023-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "VisionaryX",
+        "cargo": "SEO Specialist",
+        "inicio": "2019-03",
+        "fim": "2022-03",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UFRJ",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - SEO",
+        "link": "https://github.com/projeto-13"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-13.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação SEO",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "UX Design"
+    ],
+    "hobbies": [
+      "Meetups",
+      "Open Source",
+      "Corrida"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Diego Ribeiro",
+    "foto": "https://i.pravatar.cc/400?img=14",
+    "cargo": "Cloud Architect",
+    "resumo": "Profissional especializado em cloud architect com mais de 9 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Organização",
+      "Negociação",
+      "Visão estratégica"
+    ],
+    "experiencias": [
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Cloud Architect Senior",
+        "inicio": "2022-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "CodeLabs",
+        "cargo": "Cloud Architect",
+        "inicio": "20110-04",
+        "fim": "2021-04",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UNICAMP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Cloud",
+        "link": "https://github.com/projeto-14"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-14.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Cloud",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "IoT"
+    ],
+    "hobbies": [
+      "Open Source",
+      "Corrida",
+      "Meditação"
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Rodrigo Rodrigues",
+    "foto": "https://i.pravatar.cc/400?img=15",
+    "cargo": "UX Writer",
+    "resumo": "Profissional especializado em ux writer com mais de 10 anos de experiência no mercado de design.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CodeLabs",
+        "cargo": "UX Writer Senior",
+        "inicio": "2023-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "DigitalHub",
+        "cargo": "UX Writer",
+        "inicio": "20111-05",
+        "fim": "2022-05",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "PUC",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX",
+        "link": "https://github.com/projeto-15"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-15.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "Microservices"
+    ],
+    "hobbies": [
+      "Corrida",
+      "Meditação",
+      "Artes"
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Camile Barbosa",
+    "foto": "https://i.pravatar.cc/400?img=16",
+    "cargo": "Tech Lead",
+    "resumo": "Profissional especializado em tech lead com mais de 11 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Tech Lead Senior",
+        "inicio": "2022-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Tech Lead",
+        "inicio": "2018-06",
+        "fim": "2021-06",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "ITA",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Tech",
+        "link": "https://github.com/projeto-16"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-16.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Tech",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Otimização de Performance"
+    ],
+    "hobbies": [
+      "Meditação",
+      "Artes",
+      "Dança"
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Bruno Machado",
+    "foto": "https://i.pravatar.cc/400?img=17",
+    "cargo": "Scrum Master",
+    "resumo": "Profissional especializado em scrum master com mais de 12 anos de experiência no mercado de gestão.",
+    "localizacao": "Curitiba/PR",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Scrum Master Senior",
+        "inicio": "2023-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Scrum Master",
+        "inicio": "2019-07",
+        "fim": "2022-07",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UFMG",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Scrum",
+        "link": "https://github.com/projeto-17"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-17.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Scrum",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "IA"
+    ],
+    "hobbies": [
+      "Artes",
+      "Dança",
+      "Montanhismo"
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Jorge Castro",
+    "foto": "https://i.pravatar.cc/400?img=18",
+    "cargo": "Content Strategist",
+    "resumo": "Profissional especializado em content strategist com mais de 13 anos de experiência no mercado de marketing.",
+    "localizacao": "Brasília/DF",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Flexibilidade",
+      "Foco",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Content Strategist Senior",
+        "inicio": "2022-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Content Strategist",
+        "inicio": "20110-08",
+        "fim": "2021-08",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "USP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Content",
+        "link": "https://github.com/projeto-18"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-18.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Content",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "Machine Learning"
+    ],
+    "hobbies": [
+      "Dança",
+      "Montanhismo",
+      "Ginástica"
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Nicole Monteiro",
+    "foto": "https://randomuser.me/api/portraits/women/14.jpg",
+    "cargo": "Security Engineer",
+    "resumo": "Profissional especializado em security engineer com mais de 14 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Salvador/BA",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Foco",
+      "Empatia",
+      "Proatividade",
+      "Paciência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Security Engineer Senior",
+        "inicio": "2023-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Security Engineer",
+        "inicio": "20111-09",
+        "fim": "2022-09",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFRJ",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Security",
+        "link": "https://github.com/projeto-19"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-19.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Security",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Blockchain"
+    ],
+    "hobbies": [
+      "Montanhismo",
+      "Ginástica",
+      "Leitura"
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Silvia Nunes",
+    "foto": "https://i.pravatar.cc/400?img=20",
+    "cargo": "Mobile Developer",
+    "resumo": "Profissional especializado em mobile developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Recife/PE",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Mobile Developer Senior",
+        "inicio": "2022-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Mobile Developer",
+        "inicio": "2018-10",
+        "fim": "2021-10",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Mobile",
+        "link": "https://github.com/projeto-20"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-20.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Mobile",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Big Data"
+    ],
+    "hobbies": [
+      "Ginástica",
+      "Leitura",
+      "Programação"
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Mariana Dias",
+    "foto": "https://randomuser.me/api/portraits/women/12.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Profissional especializado em product manager com mais de 6 anos de experiência no mercado de gestão.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Product Manager Senior",
+        "inicio": "2023-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Product Manager",
+        "inicio": "2019-11",
+        "fim": "2022-11",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "PUC",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-21"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-21.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "Arquitetura de Sistemas"
+    ],
+    "hobbies": [
+      "Leitura",
+      "Programação",
+      "Games"
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Márcia Correia",
+    "foto": "https://randomuser.me/api/portraits/women/23.jpg",
+    "cargo": "Engenheiro de Software",
+    "resumo": "Profissional especializado em engenheiro de software com mais de 7 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Manaus/AM",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Organização",
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Engenheiro de Software Senior",
+        "inicio": "2022-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "StartupX",
+        "cargo": "Engenheiro de Software",
+        "inicio": "20110-01",
+        "fim": "2021-01",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "ITA",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Engenheiro",
+        "link": "https://github.com/projeto-22"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-22.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Engenheiro",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "hobbies": [
+      "Programação",
+      "Games",
+      "Yoga"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Carolina Lopes",
+    "foto": "https://i.pravatar.cc/400?img=23",
+    "cargo": "UX/UI Designer",
+    "resumo": "Profissional especializado em ux/ui designer com mais de 8 anos de experiência no mercado de design.",
+    "localizacao": "Goiânia/GO",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StartupX",
+        "cargo": "UX/UI Designer Senior",
+        "inicio": "2023-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "WebLabs",
+        "cargo": "UX/UI Designer",
+        "inicio": "20111-02",
+        "fim": "2022-02",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UFMG",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX/UI",
+        "link": "https://github.com/projeto-23"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-23.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX/UI",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "DevOps"
+    ],
+    "hobbies": [
+      "Games",
+      "Yoga",
+      "Viagens"
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Rosana Vieira",
+    "foto": "https://i.pravatar.cc/400?img=24",
+    "cargo": "Data Scientist",
+    "resumo": "Profissional especializado em data scientist com mais de 9 anos de experiência no mercado de dados.",
+    "localizacao": "Belém/PA",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebLabs",
+        "cargo": "Data Scientist Senior",
+        "inicio": "2022-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "InfraTech",
+        "cargo": "Data Scientist",
+        "inicio": "2018-03",
+        "fim": "2021-03",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "USP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-24"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-24.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Growth Hacking"
+    ],
+    "hobbies": [
+      "Yoga",
+      "Viagens",
+      "Fotografia"
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Fernanda Tavares",
+    "foto": "https://i.pravatar.cc/400?img=25",
+    "cargo": "Marketing Digital",
+    "resumo": "Profissional especializado em marketing digital com mais de 10 anos de experiência no mercado de marketing.",
+    "localizacao": "São Paulo/SP",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade",
+      "Foco"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InfraTech",
+        "cargo": "Marketing Digital Senior",
+        "inicio": "2023-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Marketing Digital",
+        "inicio": "2019-04",
+        "fim": "2022-04",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UFRJ",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Marketing",
+        "link": "https://github.com/projeto-25"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-25.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Marketing",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "Segurança"
+    ],
+    "hobbies": [
+      "Viagens",
+      "Fotografia",
+      "Música"
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Angelica Araujo",
+    "foto": "https://i.pravatar.cc/400?img=26",
+    "cargo": "DevOps Engineer",
+    "resumo": "Profissional especializado em devops engineer com mais de 11 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Flexibilidade",
+      "Foco",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "DevOps Engineer Senior",
+        "inicio": "2022-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "MarketingHub",
+        "cargo": "DevOps Engineer",
+        "inicio": "20110-05",
+        "fim": "2021-05",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UNICAMP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - DevOps",
+        "link": "https://github.com/projeto-26"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-26.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação DevOps",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "GraphQL"
+    ],
+    "hobbies": [
+      "Fotografia",
+      "Música",
+      "Futebol"
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Laura Sousa",
+    "foto": "https://i.pravatar.cc/400?img=27",
+    "cargo": "Frontend Developer",
+    "resumo": "Profissional especializado em frontend developer com mais de 12 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Frontend Developer Senior",
+        "inicio": "2023-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Frontend Developer",
+        "inicio": "20111-06",
+        "fim": "2022-06",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "PUC",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Frontend",
+        "link": "https://github.com/projeto-27"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-27.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Frontend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Testing"
+    ],
+    "hobbies": [
+      "Música",
+      "Futebol",
+      "Ciência"
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Livia Teixeira",
+    "foto": "https://i.pravatar.cc/400?img=28",
+    "cargo": "QA Engineer",
+    "resumo": "Profissional especializado em qa engineer com mais de 13 anos de experiência no mercado de qualidade.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Qualidade",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "QA Engineer Senior",
+        "inicio": "2022-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em qualidade"
+      },
+      {
+        "empresa": "QualityFirst",
+        "cargo": "QA Engineer",
+        "inicio": "2018-07",
+        "fim": "2021-07",
+        "descricao": "Experiência prática em qualidade"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "ITA",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - QA",
+        "link": "https://github.com/projeto-28"
+      },
+      {
+        "titulo": "Plataforma Qualidade",
+        "link": "https://exemplo-28.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação QA",
+      "Profissional Certificado",
+      "Especialista em Qualidade"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Cloud Computing"
+    ],
+    "hobbies": [
+      "Futebol",
+      "Ciência",
+      "Culinária"
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Ana Silva",
+    "foto": "https://i.pravatar.cc/400?img=29",
+    "cargo": "Business Analyst",
+    "resumo": "Profissional especializado em business analyst com mais de 14 anos de experiência no mercado de gestão.",
+    "localizacao": "Curitiba/PR",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Organização",
+      "Negociação",
+      "Visão estratégica"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Business Analyst Senior",
+        "inicio": "2023-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Business Analyst",
+        "inicio": "2019-08",
+        "fim": "2022-08",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFMG",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Business",
+        "link": "https://github.com/projeto-29"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-29.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Business",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "UX Design"
+    ],
+    "hobbies": [
+      "Ciência",
+      "Culinária",
+      "Filmes"
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Clarissa Santos",
+    "foto": "https://i.pravatar.cc/400?img=30",
+    "cargo": "Backend Developer",
+    "resumo": "Profissional especializado em backend developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Brasília/DF",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Backend Developer Senior",
+        "inicio": "2022-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "Backend Developer",
+        "inicio": "20110-09",
+        "fim": "2021-09",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "USP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Backend",
+        "link": "https://github.com/projeto-30"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-30.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Backend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "IoT"
+    ],
+    "hobbies": [
+      "Culinária",
+      "Filmes",
+      "Podcasts"
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Bruna Oliveira",
+    "foto": "https://i.pravatar.cc/400?img=31",
+    "cargo": "Product Designer",
+    "resumo": "Profissional especializado em product designer com mais de 6 anos de experiência no mercado de design.",
+    "localizacao": "Salvador/BA",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "Product Designer Senior",
+        "inicio": "2023-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Product Designer",
+        "inicio": "20111-10",
+        "fim": "2022-10",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UFRJ",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-31"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-31.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "Microservices"
+    ],
+    "hobbies": [
+      "Filmes",
+      "Podcasts",
+      "Meetups"
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Leticia Costa",
+    "foto": "https://i.pravatar.cc/400?img=32",
+    "cargo": "Data Analyst",
+    "resumo": "Profissional especializado em data analyst com mais de 7 anos de experiência no mercado de dados.",
+    "localizacao": "Recife/PE",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Data Analyst Senior",
+        "inicio": "2022-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "CodeLabs",
+        "cargo": "Data Analyst",
+        "inicio": "2018-11",
+        "fim": "2021-11",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UNICAMP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-32"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-32.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Otimização de Performance"
+    ],
+    "hobbies": [
+      "Podcasts",
+      "Meetups",
+      "Open Source"
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Norberto Ferreira",
+    "foto": "https://i.pravatar.cc/400?img=33",
+    "cargo": "SEO Specialist",
+    "resumo": "Profissional especializado em seo specialist com mais de 8 anos de experiência no mercado de marketing.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Flexibilidade",
+      "Foco",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CodeLabs",
+        "cargo": "SEO Specialist Senior",
+        "inicio": "2023-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "DigitalHub",
+        "cargo": "SEO Specialist",
+        "inicio": "2019-01",
+        "fim": "2022-01",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "PUC",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - SEO",
+        "link": "https://github.com/projeto-33"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-33.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação SEO",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "IA"
+    ],
+    "hobbies": [
+      "Meetups",
+      "Open Source",
+      "Corrida"
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Gabriela Mendes",
+    "foto": "https://i.pravatar.cc/400?img=34",
+    "cargo": "Cloud Architect",
+    "resumo": "Profissional especializado em cloud architect com mais de 9 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Manaus/AM",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Foco",
+      "Empatia",
+      "Proatividade",
+      "Paciência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Cloud Architect Senior",
+        "inicio": "2022-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Cloud Architect",
+        "inicio": "20110-02",
+        "fim": "2021-02",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "ITA",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Cloud",
+        "link": "https://github.com/projeto-34"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-34.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Cloud",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "Machine Learning"
+    ],
+    "hobbies": [
+      "Open Source",
+      "Corrida",
+      "Meditação"
+    ]
+  },
+  {
+    "id": 35,
+    "nome": "Renato Gomes",
+    "foto": "https://randomuser.me/api/portraits/men/79.jpg",
+    "cargo": "UX Writer",
+    "resumo": "Profissional especializado em ux writer com mais de 10 anos de experiência no mercado de design.",
+    "localizacao": "Goiânia/GO",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "UX Writer Senior",
+        "inicio": "2023-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "StrategyHub",
+        "cargo": "UX Writer",
+        "inicio": "20111-03",
+        "fim": "2022-03",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UFMG",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX",
+        "link": "https://github.com/projeto-35"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-35.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Blockchain"
+    ],
+    "hobbies": [
+      "Corrida",
+      "Meditação",
+      "Artes"
+    ]
+  },
+  {
+    "id": 36,
+    "nome": "Viviane Martins",
+    "foto": "https://i.pravatar.cc/400?img=36",
+    "cargo": "Tech Lead",
+    "resumo": "Profissional especializado em tech lead com mais de 11 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Belém/PA",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Tech Lead Senior",
+        "inicio": "2022-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Tech Lead",
+        "inicio": "2018-04",
+        "fim": "2021-04",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "USP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Tech",
+        "link": "https://github.com/projeto-36"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-36.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Tech",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Big Data"
+    ],
+    "hobbies": [
+      "Meditação",
+      "Artes",
+      "Dança"
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Otavio Pereira",
+    "foto": "https://randomuser.me/api/portraits/men/81.jpg",
+    "cargo": "Scrum Master",
+    "resumo": "Profissional especializado em scrum master com mais de 12 anos de experiência no mercado de gestão.",
+    "localizacao": "São Paulo/SP",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Organização",
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Scrum Master Senior",
+        "inicio": "2023-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Scrum Master",
+        "inicio": "2019-05",
+        "fim": "2022-05",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UFRJ",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Scrum",
+        "link": "https://github.com/projeto-37"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-37.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Scrum",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "Arquitetura de Sistemas"
+    ],
+    "hobbies": [
+      "Artes",
+      "Dança",
+      "Montanhismo"
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Claudia Rocha",
+    "foto": "https://i.pravatar.cc/400?img=38",
+    "cargo": "Content Strategist",
+    "resumo": "Profissional especializado em content strategist com mais de 13 anos de experiência no mercado de marketing.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Content Strategist Senior",
+        "inicio": "2022-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Content Strategist",
+        "inicio": "20110-06",
+        "fim": "2021-06",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UNICAMP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Content",
+        "link": "https://github.com/projeto-38"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-38.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Content",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "hobbies": [
+      "Dança",
+      "Montanhismo",
+      "Ginástica"
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Vicente Alves",
+    "foto": "https://randomuser.me/api/portraits/men/83.jpg",
+    "cargo": "Security Engineer",
+    "resumo": "Profissional especializado em security engineer com mais de 14 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Security Engineer Senior",
+        "inicio": "2023-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Security Engineer",
+        "inicio": "20111-07",
+        "fim": "2022-07",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "PUC",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Security",
+        "link": "https://github.com/projeto-39"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-39.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Security",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "DevOps"
+    ],
+    "hobbies": [
+      "Montanhismo",
+      "Ginástica",
+      "Leitura"
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Raquel Souza",
+    "foto": "https://i.pravatar.cc/400?img=40",
+    "cargo": "Mobile Developer",
+    "resumo": "Profissional especializado em mobile developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade",
+      "Foco"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Mobile Developer Senior",
+        "inicio": "2022-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "StartupX",
+        "cargo": "Mobile Developer",
+        "inicio": "2018-08",
+        "fim": "2021-08",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "ITA",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Mobile",
+        "link": "https://github.com/projeto-40"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-40.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Mobile",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Growth Hacking"
+    ],
+    "hobbies": [
+      "Ginástica",
+      "Leitura",
+      "Programação"
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Giulia Carvalho",
+    "foto": "https://i.pravatar.cc/400?img=41",
+    "cargo": "Product Manager",
+    "resumo": "Profissional especializado em product manager com mais de 6 anos de experiência no mercado de gestão.",
+    "localizacao": "Curitiba/PR",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Flexibilidade",
+      "Foco",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StartupX",
+        "cargo": "Product Manager Senior",
+        "inicio": "2023-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "WebLabs",
+        "cargo": "Product Manager",
+        "inicio": "2019-09",
+        "fim": "2022-09",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UFMG",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-41"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-41.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "Segurança"
+    ],
+    "hobbies": [
+      "Leitura",
+      "Programação",
+      "Games"
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Marisa Ribeiro",
+    "foto": "https://randomuser.me/api/portraits/women/78.jpg",
+    "cargo": "Engenheiro de Software",
+    "resumo": "Profissional especializado em engenheiro de software com mais de 7 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Brasília/DF",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebLabs",
+        "cargo": "Engenheiro de Software Senior",
+        "inicio": "2022-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "InfraTech",
+        "cargo": "Engenheiro de Software",
+        "inicio": "20110-10",
+        "fim": "2021-10",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "USP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Engenheiro",
+        "link": "https://github.com/projeto-42"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-42.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Engenheiro",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "GraphQL"
+    ],
+    "hobbies": [
+      "Programação",
+      "Games",
+      "Yoga"
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Vanessa Rodrigues",
+    "foto": "https://i.pravatar.cc/400?img=43",
+    "cargo": "UX/UI Designer",
+    "resumo": "Profissional especializado em ux/ui designer com mais de 8 anos de experiência no mercado de design.",
+    "localizacao": "Salvador/BA",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InfraTech",
+        "cargo": "UX/UI Designer Senior",
+        "inicio": "2023-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "UX/UI Designer",
+        "inicio": "20111-11",
+        "fim": "2022-11",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UFRJ",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX/UI",
+        "link": "https://github.com/projeto-43"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-43.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX/UI",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Testing"
+    ],
+    "hobbies": [
+      "Games",
+      "Yoga",
+      "Viagens"
+    ]
+  },
+  {
+    "id": 44,
+    "nome": "Soraya Barbosa",
+    "foto": "https://i.pravatar.cc/400?img=44",
+    "cargo": "Data Scientist",
+    "resumo": "Profissional especializado em data scientist com mais de 9 anos de experiência no mercado de dados.",
+    "localizacao": "Recife/PE",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Organização",
+      "Negociação",
+      "Visão estratégica"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Data Scientist Senior",
+        "inicio": "2022-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Data Scientist",
+        "inicio": "2018-01",
+        "fim": "2021-01",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-44"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-44.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Cloud Computing"
+    ],
+    "hobbies": [
+      "Yoga",
+      "Viagens",
+      "Fotografia"
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "Julia Machado",
+    "foto": "https://i.pravatar.cc/400?img=45",
+    "cargo": "Marketing Digital",
+    "resumo": "Profissional especializado em marketing digital com mais de 10 anos de experiência no mercado de marketing.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Marketing Digital Senior",
+        "inicio": "2023-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Marketing Digital",
+        "inicio": "2019-02",
+        "fim": "2022-02",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "PUC",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Marketing",
+        "link": "https://github.com/projeto-45"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-45.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Marketing",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "UX Design"
+    ],
+    "hobbies": [
+      "Viagens",
+      "Fotografia",
+      "Música"
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "Mirna Castro",
+    "foto": "https://randomuser.me/api/portraits/women/80.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Profissional especializado em devops engineer com mais de 11 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Manaus/AM",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "DevOps Engineer Senior",
+        "inicio": "2022-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "QualityFirst",
+        "cargo": "DevOps Engineer",
+        "inicio": "20110-03",
+        "fim": "2021-03",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "ITA",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - DevOps",
+        "link": "https://github.com/projeto-46"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-46.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação DevOps",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "IoT"
+    ],
+    "hobbies": [
+      "Fotografia",
+      "Música",
+      "Futebol"
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "Marcela Monteiro",
+    "foto": "https://i.pravatar.cc/400?img=47",
+    "cargo": "Frontend Developer",
+    "resumo": "Profissional especializado em frontend developer com mais de 12 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Goiânia/GO",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Frontend Developer Senior",
+        "inicio": "2023-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Frontend Developer",
+        "inicio": "20111-04",
+        "fim": "2022-04",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UFMG",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Frontend",
+        "link": "https://github.com/projeto-47"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-47.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Frontend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "Microservices"
+    ],
+    "hobbies": [
+      "Música",
+      "Futebol",
+      "Ciência"
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "Cristiane Nunes",
+    "foto": "https://i.pravatar.cc/400?img=48",
+    "cargo": "QA Engineer",
+    "resumo": "Profissional especializado em qa engineer com mais de 13 anos de experiência no mercado de qualidade.",
+    "localizacao": "Belém/PA",
+    "area": "Qualidade",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Flexibilidade",
+      "Foco",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "QA Engineer Senior",
+        "inicio": "2022-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em qualidade"
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "QA Engineer",
+        "inicio": "2018-05",
+        "fim": "2021-05",
+        "descricao": "Experiência prática em qualidade"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "USP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - QA",
+        "link": "https://github.com/projeto-48"
+      },
+      {
+        "titulo": "Plataforma Qualidade",
+        "link": "https://exemplo-48.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação QA",
+      "Profissional Certificado",
+      "Especialista em Qualidade"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Otimização de Performance"
+    ],
+    "hobbies": [
+      "Futebol",
+      "Ciência",
+      "Culinária"
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "Eduarda Dias",
+    "foto": "https://i.pravatar.cc/400?img=49",
+    "cargo": "Business Analyst",
+    "resumo": "Profissional especializado em business analyst com mais de 14 anos de experiência no mercado de gestão.",
+    "localizacao": "São Paulo/SP",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Foco",
+      "Empatia",
+      "Proatividade",
+      "Paciência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "Business Analyst Senior",
+        "inicio": "2023-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Business Analyst",
+        "inicio": "2019-06",
+        "fim": "2022-06",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFRJ",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Business",
+        "link": "https://github.com/projeto-49"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-49.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Business",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "IA"
+    ],
+    "hobbies": [
+      "Ciência",
+      "Culinária",
+      "Filmes"
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "Suzana Correia",
+    "foto": "https://randomuser.me/api/portraits/women/82.jpg",
+    "cargo": "Backend Developer",
+    "resumo": "Profissional especializado em backend developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Backend Developer Senior",
+        "inicio": "2022-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "CodeLabs",
+        "cargo": "Backend Developer",
+        "inicio": "20110-07",
+        "fim": "2021-07",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UNICAMP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Backend",
+        "link": "https://github.com/projeto-50"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-50.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Backend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "Machine Learning"
+    ],
+    "hobbies": [
+      "Culinária",
+      "Filmes",
+      "Podcasts"
+    ]
+  },
+  {
+    "id": 51,
+    "nome": "Adolfo Lopes",
+    "foto": "https://i.pravatar.cc/400?img=51",
+    "cargo": "Product Designer",
+    "resumo": "Profissional especializado em product designer com mais de 6 anos de experiência no mercado de design.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CodeLabs",
+        "cargo": "Product Designer Senior",
+        "inicio": "2023-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Product Designer",
+        "inicio": "20111-08",
+        "fim": "2022-08",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "PUC",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-51"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-51.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Blockchain"
+    ],
+    "hobbies": [
+      "Filmes",
+      "Podcasts",
+      "Meetups"
+    ]
+  },
+  {
+    "id": 52,
+    "nome": "Guilherme Vieira",
+    "foto": "https://i.pravatar.cc/400?img=52",
+    "cargo": "Data Analyst",
+    "resumo": "Profissional especializado em data analyst com mais de 7 anos de experiência no mercado de dados.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Organização",
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Data Analyst Senior",
+        "inicio": "2022-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Data Analyst",
+        "inicio": "2018-09",
+        "fim": "2021-09",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "ITA",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-52"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-52.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Big Data"
+    ],
+    "hobbies": [
+      "Podcasts",
+      "Meetups",
+      "Open Source"
+    ]
+  },
+  {
+    "id": 53,
+    "nome": "Carlos Tavares",
+    "foto": "https://i.pravatar.cc/400?img=53",
+    "cargo": "SEO Specialist",
+    "resumo": "Profissional especializado em seo specialist com mais de 8 anos de experiência no mercado de marketing.",
+    "localizacao": "Curitiba/PR",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "SEO Specialist Senior",
+        "inicio": "2023-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "StrategyHub",
+        "cargo": "SEO Specialist",
+        "inicio": "2019-10",
+        "fim": "2022-10",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UFMG",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - SEO",
+        "link": "https://github.com/projeto-53"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-53.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação SEO",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "Arquitetura de Sistemas"
+    ],
+    "hobbies": [
+      "Meetups",
+      "Open Source",
+      "Corrida"
+    ]
+  },
+  {
+    "id": 54,
+    "nome": "Eduardo Araujo",
+    "foto": "https://i.pravatar.cc/400?img=54",
+    "cargo": "Cloud Architect",
+    "resumo": "Profissional especializado em cloud architect com mais de 9 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Brasília/DF",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Cloud Architect Senior",
+        "inicio": "2022-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Cloud Architect",
+        "inicio": "20110-11",
+        "fim": "2021-11",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "USP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Cloud",
+        "link": "https://github.com/projeto-54"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-54.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Cloud",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "hobbies": [
+      "Open Source",
+      "Corrida",
+      "Meditação"
+    ]
+  },
+  {
+    "id": 55,
+    "nome": "Roberto Sousa",
+    "foto": "https://i.pravatar.cc/400?img=55",
+    "cargo": "UX Writer",
+    "resumo": "Profissional especializado em ux writer com mais de 10 anos de experiência no mercado de design.",
+    "localizacao": "Salvador/BA",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade",
+      "Foco"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "UX Writer Senior",
+        "inicio": "2023-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "DataSolutions",
+        "cargo": "UX Writer",
+        "inicio": "20111-01",
+        "fim": "2022-01",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UFRJ",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX",
+        "link": "https://github.com/projeto-55"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-55.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "DevOps"
+    ],
+    "hobbies": [
+      "Corrida",
+      "Meditação",
+      "Artes"
+    ]
+  },
+  {
+    "id": 56,
+    "nome": "Miguel Teixeira",
+    "foto": "https://i.pravatar.cc/400?img=56",
+    "cargo": "Tech Lead",
+    "resumo": "Profissional especializado em tech lead com mais de 11 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Recife/PE",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Flexibilidade",
+      "Foco",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Tech Lead Senior",
+        "inicio": "2022-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Tech Lead",
+        "inicio": "2018-02",
+        "fim": "2021-02",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UNICAMP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Tech",
+        "link": "https://github.com/projeto-56"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-56.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Tech",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Growth Hacking"
+    ],
+    "hobbies": [
+      "Meditação",
+      "Artes",
+      "Dança"
+    ]
+  },
+  {
+    "id": 57,
+    "nome": "Felipe Silva",
+    "foto": "https://i.pravatar.cc/400?img=57",
+    "cargo": "Scrum Master",
+    "resumo": "Profissional especializado em scrum master com mais de 12 anos de experiência no mercado de gestão.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Scrum Master Senior",
+        "inicio": "2023-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Scrum Master",
+        "inicio": "2019-03",
+        "fim": "2022-03",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "PUC",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Scrum",
+        "link": "https://github.com/projeto-57"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-57.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Scrum",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "Segurança"
+    ],
+    "hobbies": [
+      "Artes",
+      "Dança",
+      "Montanhismo"
+    ]
+  },
+  {
+    "id": 58,
+    "nome": "Pedro Santos",
+    "foto": "https://i.pravatar.cc/400?img=58",
+    "cargo": "Content Strategist",
+    "resumo": "Profissional especializado em content strategist com mais de 13 anos de experiência no mercado de marketing.",
+    "localizacao": "Manaus/AM",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Content Strategist Senior",
+        "inicio": "2022-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "StartupX",
+        "cargo": "Content Strategist",
+        "inicio": "20110-04",
+        "fim": "2021-04",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "ITA",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Content",
+        "link": "https://github.com/projeto-58"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-58.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Content",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "GraphQL"
+    ],
+    "hobbies": [
+      "Dança",
+      "Montanhismo",
+      "Ginástica"
+    ]
+  },
+  {
+    "id": 59,
+    "nome": "Lucas Oliveira",
+    "foto": "https://i.pravatar.cc/400?img=59",
+    "cargo": "Security Engineer",
+    "resumo": "Profissional especializado em security engineer com mais de 14 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Goiânia/GO",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Organização",
+      "Negociação",
+      "Visão estratégica"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StartupX",
+        "cargo": "Security Engineer Senior",
+        "inicio": "2023-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "WebLabs",
+        "cargo": "Security Engineer",
+        "inicio": "20111-05",
+        "fim": "2022-05",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFMG",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Security",
+        "link": "https://github.com/projeto-59"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-59.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Security",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Testing"
+    ],
+    "hobbies": [
+      "Montanhismo",
+      "Ginástica",
+      "Leitura"
+    ]
+  },
+  {
+    "id": 60,
+    "nome": "João Costa",
+    "foto": "https://i.pravatar.cc/400?img=60",
+    "cargo": "Mobile Developer",
+    "resumo": "Profissional especializado em mobile developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Belém/PA",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebLabs",
+        "cargo": "Mobile Developer Senior",
+        "inicio": "2022-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "InfraTech",
+        "cargo": "Mobile Developer",
+        "inicio": "2018-06",
+        "fim": "2021-06",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "USP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Mobile",
+        "link": "https://github.com/projeto-60"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-60.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Mobile",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Cloud Computing"
+    ],
+    "hobbies": [
+      "Ginástica",
+      "Leitura",
+      "Programação"
+    ]
+  },
+  {
+    "id": 61,
+    "nome": "André Ferreira",
+    "foto": "https://randomuser.me/api/portraits/men/89.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Profissional especializado em product manager com mais de 6 anos de experiência no mercado de gestão.",
+    "localizacao": "São Paulo/SP",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InfraTech",
+        "cargo": "Product Manager Senior",
+        "inicio": "2023-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Product Manager",
+        "inicio": "2019-07",
+        "fim": "2022-07",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UFRJ",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-61"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-61.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "UX Design"
+    ],
+    "hobbies": [
+      "Leitura",
+      "Programação",
+      "Games"
+    ]
+  },
+  {
+    "id": 62,
+    "nome": "Fernanda Mendes",
+    "foto": "https://randomuser.me/api/portraits/women/84.jpg",
+    "cargo": "Engenheiro de Software",
+    "resumo": "Profissional especializado em engenheiro de software com mais de 7 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Engenheiro de Software Senior",
+        "inicio": "2022-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Engenheiro de Software",
+        "inicio": "20110-08",
+        "fim": "2021-08",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UNICAMP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Engenheiro",
+        "link": "https://github.com/projeto-62"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-62.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Engenheiro",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "IoT"
+    ],
+    "hobbies": [
+      "Programação",
+      "Games",
+      "Yoga"
+    ]
+  },
+  {
+    "id": 63,
+    "nome": "Henrique Gomes",
+    "foto": "https://randomuser.me/api/portraits/men/85.jpg",
+    "cargo": "UX/UI Designer",
+    "resumo": "Profissional especializado em ux/ui designer com mais de 8 anos de experiência no mercado de design.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Flexibilidade",
+      "Foco",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MarketingHub",
+        "cargo": "UX/UI Designer Senior",
+        "inicio": "2023-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "UX/UI Designer",
+        "inicio": "20111-09",
+        "fim": "2022-09",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "PUC",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX/UI",
+        "link": "https://github.com/projeto-63"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-63.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX/UI",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "Microservices"
+    ],
+    "hobbies": [
+      "Games",
+      "Yoga",
+      "Viagens"
+    ]
+  },
+  {
+    "id": 64,
+    "nome": "Mario Martins",
+    "foto": "https://i.pravatar.cc/400?img=64",
+    "cargo": "Data Scientist",
+    "resumo": "Profissional especializado em data scientist com mais de 9 anos de experiência no mercado de dados.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Foco",
+      "Empatia",
+      "Proatividade",
+      "Paciência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Data Scientist Senior",
+        "inicio": "2022-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Data Scientist",
+        "inicio": "2018-10",
+        "fim": "2021-10",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "ITA",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-64"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-64.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Otimização de Performance"
+    ],
+    "hobbies": [
+      "Yoga",
+      "Viagens",
+      "Fotografia"
+    ]
+  },
+  {
+    "id": 65,
+    "nome": "Diego Pereira",
+    "foto": "https://i.pravatar.cc/400?img=65",
+    "cargo": "Marketing Digital",
+    "resumo": "Profissional especializado em marketing digital com mais de 10 anos de experiência no mercado de marketing.",
+    "localizacao": "Curitiba/PR",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Marketing Digital Senior",
+        "inicio": "2023-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Marketing Digital",
+        "inicio": "2019-11",
+        "fim": "2022-11",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UFMG",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Marketing",
+        "link": "https://github.com/projeto-65"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-65.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Marketing",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "IA"
+    ],
+    "hobbies": [
+      "Viagens",
+      "Fotografia",
+      "Música"
+    ]
+  },
+  {
+    "id": 66,
+    "nome": "Patricia Rocha",
+    "foto": "https://randomuser.me/api/portraits/women/86.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Profissional especializado em devops engineer com mais de 11 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Brasília/DF",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "DevOps Engineer Senior",
+        "inicio": "2022-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "DevOps Engineer",
+        "inicio": "20110-01",
+        "fim": "2021-01",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "USP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - DevOps",
+        "link": "https://github.com/projeto-66"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-66.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação DevOps",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "Machine Learning"
+    ],
+    "hobbies": [
+      "Fotografia",
+      "Música",
+      "Futebol"
+    ]
+  },
+  {
+    "id": 67,
+    "nome": "Mateus Alves",
+    "foto": "https://i.pravatar.cc/400?img=67",
+    "cargo": "Frontend Developer",
+    "resumo": "Profissional especializado em frontend developer com mais de 12 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Salvador/BA",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Organização",
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "Frontend Developer Senior",
+        "inicio": "2023-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Frontend Developer",
+        "inicio": "20111-02",
+        "fim": "2022-02",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UFRJ",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Frontend",
+        "link": "https://github.com/projeto-67"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-67.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Frontend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Blockchain"
+    ],
+    "hobbies": [
+      "Música",
+      "Futebol",
+      "Ciência"
+    ]
+  },
+  {
+    "id": 68,
+    "nome": "Gustavo Souza",
+    "foto": "https://i.pravatar.cc/400?img=68",
+    "cargo": "QA Engineer",
+    "resumo": "Profissional especializado em qa engineer com mais de 13 anos de experiência no mercado de qualidade.",
+    "localizacao": "Recife/PE",
+    "area": "Qualidade",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "VisionaryX",
+        "cargo": "QA Engineer Senior",
+        "inicio": "2022-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em qualidade"
+      },
+      {
+        "empresa": "CodeLabs",
+        "cargo": "QA Engineer",
+        "inicio": "2018-03",
+        "fim": "2021-03",
+        "descricao": "Experiência prática em qualidade"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UNICAMP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - QA",
+        "link": "https://github.com/projeto-68"
+      },
+      {
+        "titulo": "Plataforma Qualidade",
+        "link": "https://exemplo-68.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação QA",
+      "Profissional Certificado",
+      "Especialista em Qualidade"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Big Data"
+    ],
+    "hobbies": [
+      "Futebol",
+      "Ciência",
+      "Culinária"
+    ]
+  },
+  {
+    "id": 69,
+    "nome": "Ricardo Carvalho",
+    "foto": "https://randomuser.me/api/portraits/men/87.jpg",
+    "cargo": "Business Analyst",
+    "resumo": "Profissional especializado em business analyst com mais de 14 anos de experiência no mercado de gestão.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CodeLabs",
+        "cargo": "Business Analyst Senior",
+        "inicio": "2023-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Business Analyst",
+        "inicio": "2019-04",
+        "fim": "2022-04",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "PUC",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Business",
+        "link": "https://github.com/projeto-69"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-69.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Business",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "Arquitetura de Sistemas"
+    ],
+    "hobbies": [
+      "Ciência",
+      "Culinária",
+      "Filmes"
+    ]
+  },
+  {
+    "id": 70,
+    "nome": "Layla Ribeiro",
+    "foto": "https://randomuser.me/api/portraits/women/88.jpg",
+    "cargo": "Backend Developer",
+    "resumo": "Profissional especializado em backend developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Manaus/AM",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade",
+      "Foco"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Backend Developer Senior",
+        "inicio": "2022-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Backend Developer",
+        "inicio": "20110-05",
+        "fim": "2021-05",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "ITA",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Backend",
+        "link": "https://github.com/projeto-70"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-70.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Backend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "hobbies": [
+      "Culinária",
+      "Filmes",
+      "Podcasts"
+    ]
+  },
+  {
+    "id": 71,
+    "nome": "Victor Rodrigues",
+    "foto": "https://randomuser.me/api/portraits/men/91.jpg",
+    "cargo": "Product Designer",
+    "resumo": "Profissional especializado em product designer com mais de 6 anos de experiência no mercado de design.",
+    "localizacao": "Goiânia/GO",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Flexibilidade",
+      "Foco",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Product Designer Senior",
+        "inicio": "2023-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Product Designer",
+        "inicio": "20111-06",
+        "fim": "2022-06",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UFMG",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-71"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-71.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "DevOps"
+    ],
+    "hobbies": [
+      "Filmes",
+      "Podcasts",
+      "Meetups"
+    ]
+  },
+  {
+    "id": 72,
+    "nome": "Helena Barbosa",
+    "foto": "https://randomuser.me/api/portraits/women/92.jpg",
+    "cargo": "Data Analyst",
+    "resumo": "Profissional especializado em data analyst com mais de 7 anos de experiência no mercado de dados.",
+    "localizacao": "Belém/PA",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Data Analyst Senior",
+        "inicio": "2022-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Data Analyst",
+        "inicio": "2018-07",
+        "fim": "2021-07",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "USP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-72"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-72.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Growth Hacking"
+    ],
+    "hobbies": [
+      "Podcasts",
+      "Meetups",
+      "Open Source"
+    ]
+  },
+  {
+    "id": 73,
+    "nome": "Bruno Machado",
+    "foto": "https://randomuser.me/api/portraits/men/95.jpg",
+    "cargo": "SEO Specialist",
+    "resumo": "Profissional especializado em seo specialist com mais de 8 anos de experiência no mercado de marketing.",
+    "localizacao": "São Paulo/SP",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização"
+    ],
+    "experiencias": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "SEO Specialist Senior",
+        "inicio": "2023-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "DataSolutions",
+        "cargo": "SEO Specialist",
+        "inicio": "2019-08",
+        "fim": "2022-08",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UFRJ",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - SEO",
+        "link": "https://github.com/projeto-73"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-73.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação SEO",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "Segurança"
+    ],
+    "hobbies": [
+      "Meetups",
+      "Open Source",
+      "Corrida"
+    ]
+  },
+  {
+    "id": 74,
+    "nome": "Natalia Castro",
+    "foto": "https://randomuser.me/api/portraits/women/94.jpg",
+    "cargo": "Cloud Architect",
+    "resumo": "Profissional especializado em cloud architect com mais de 9 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Organização",
+      "Negociação",
+      "Visão estratégica"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DataSolutions",
+        "cargo": "Cloud Architect Senior",
+        "inicio": "2022-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "DesignStudio",
+        "cargo": "Cloud Architect",
+        "inicio": "20110-09",
+        "fim": "2021-09",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UNICAMP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Cloud",
+        "link": "https://github.com/projeto-74"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-74.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Cloud",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "GraphQL"
+    ],
+    "hobbies": [
+      "Open Source",
+      "Corrida",
+      "Meditação"
+    ]
+  },
+  {
+    "id": 75,
+    "nome": "Gustavo Monteiro",
+    "foto": "https://randomuser.me/api/portraits/men/97.jpg",
+    "cargo": "UX Writer",
+    "resumo": "Profissional especializado em ux writer com mais de 10 anos de experiência no mercado de design.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DesignStudio",
+        "cargo": "UX Writer Senior",
+        "inicio": "2023-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "UX Writer",
+        "inicio": "20111-10",
+        "fim": "2022-10",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "PUC",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX",
+        "link": "https://github.com/projeto-75"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-75.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Testing"
+    ],
+    "hobbies": [
+      "Corrida",
+      "Meditação",
+      "Artes"
+    ]
+  },
+  {
+    "id": 76,
+    "nome": "Sophia Nunes",
+    "foto": "https://randomuser.me/api/portraits/women/1.jpg",
+    "cargo": "Tech Lead",
+    "resumo": "Profissional especializado em tech lead com mais de 11 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CloudInnovate",
+        "cargo": "Tech Lead Senior",
+        "inicio": "2022-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "StartupX",
+        "cargo": "Tech Lead",
+        "inicio": "2018-11",
+        "fim": "2021-11",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "ITA",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Tech",
+        "link": "https://github.com/projeto-76"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-76.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Tech",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Cloud Computing"
+    ],
+    "hobbies": [
+      "Meditação",
+      "Artes",
+      "Dança"
+    ]
+  },
+  {
+    "id": 77,
+    "nome": "Felipe Dias",
+    "foto": "https://randomuser.me/api/portraits/men/98.jpg",
+    "cargo": "Scrum Master",
+    "resumo": "Profissional especializado em scrum master com mais de 12 anos de experiência no mercado de gestão.",
+    "localizacao": "Curitiba/PR",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StartupX",
+        "cargo": "Scrum Master Senior",
+        "inicio": "2023-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "WebLabs",
+        "cargo": "Scrum Master",
+        "inicio": "2019-01",
+        "fim": "2022-01",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "UFMG",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Scrum",
+        "link": "https://github.com/projeto-77"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-77.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Scrum",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "UX Design"
+    ],
+    "hobbies": [
+      "Artes",
+      "Dança",
+      "Montanhismo"
+    ]
+  },
+  {
+    "id": 78,
+    "nome": "Aurora Correia",
+    "foto": "https://randomuser.me/api/portraits/women/2.jpg",
+    "cargo": "Content Strategist",
+    "resumo": "Profissional especializado em content strategist com mais de 13 anos de experiência no mercado de marketing.",
+    "localizacao": "Brasília/DF",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Criatividade",
+      "Flexibilidade",
+      "Foco",
+      "Empatia"
+    ],
+    "experiencias": [
+      {
+        "empresa": "WebLabs",
+        "cargo": "Content Strategist Senior",
+        "inicio": "2022-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "InfraTech",
+        "cargo": "Content Strategist",
+        "inicio": "20110-02",
+        "fim": "2021-02",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "USP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Content",
+        "link": "https://github.com/projeto-78"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-78.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Content",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "IoT"
+    ],
+    "hobbies": [
+      "Dança",
+      "Montanhismo",
+      "Ginástica"
+    ]
+  },
+  {
+    "id": 79,
+    "nome": "Marcus Lopes",
+    "foto": "https://randomuser.me/api/portraits/men/99.jpg",
+    "cargo": "Security Engineer",
+    "resumo": "Profissional especializado em security engineer com mais de 14 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Salvador/BA",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Foco",
+      "Empatia",
+      "Proatividade",
+      "Paciência"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InfraTech",
+        "cargo": "Security Engineer Senior",
+        "inicio": "2023-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Security Engineer",
+        "inicio": "20111-03",
+        "fim": "2022-03",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFRJ",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Security",
+        "link": "https://github.com/projeto-79"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-79.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Security",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "Microservices"
+    ],
+    "hobbies": [
+      "Montanhismo",
+      "Ginástica",
+      "Leitura"
+    ]
+  },
+  {
+    "id": 80,
+    "nome": "Iris Vieira",
+    "foto": "https://randomuser.me/api/portraits/women/3.jpg",
+    "cargo": "Mobile Developer",
+    "resumo": "Profissional especializado em mobile developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Recife/PE",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico"
+    ],
+    "experiencias": [
+      {
+        "empresa": "AnalyticsPro",
+        "cargo": "Mobile Developer Senior",
+        "inicio": "2022-04",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Mobile Developer",
+        "inicio": "2018-04",
+        "fim": "2021-04",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UNICAMP",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Mobile",
+        "link": "https://github.com/projeto-80"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-80.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Mobile",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Otimização de Performance"
+    ],
+    "hobbies": [
+      "Ginástica",
+      "Leitura",
+      "Programação"
+    ]
+  },
+  {
+    "id": 81,
+    "nome": "Natan Tavares",
+    "foto": "https://randomuser.me/api/portraits/men/1.jpg",
+    "cargo": "Product Manager",
+    "resumo": "Profissional especializado em product manager com mais de 6 anos de experiência no mercado de gestão.",
+    "localizacao": "Fortaleza/CE",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização",
+      "Negociação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "MarketingHub",
+        "cargo": "Product Manager Senior",
+        "inicio": "2023-05",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Product Manager",
+        "inicio": "2019-05",
+        "fim": "2022-05",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "PUC",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Product",
+        "link": "https://github.com/projeto-81"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-81.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Product",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "IA"
+    ],
+    "hobbies": [
+      "Leitura",
+      "Programação",
+      "Games"
+    ]
+  },
+  {
+    "id": 82,
+    "nome": "Celeste Araujo",
+    "foto": "https://randomuser.me/api/portraits/women/4.jpg",
+    "cargo": "Engenheiro de Software",
+    "resumo": "Profissional especializado em engenheiro de software com mais de 7 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Manaus/AM",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "AWS"
+    ],
+    "softSkills": [
+      "Organização",
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DevOps Plus",
+        "cargo": "Engenheiro de Software Senior",
+        "inicio": "2022-06",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "QualityFirst",
+        "cargo": "Engenheiro de Software",
+        "inicio": "20110-06",
+        "fim": "2021-06",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "ITA",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Engenheiro",
+        "link": "https://github.com/projeto-82"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-82.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Engenheiro",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "Machine Learning"
+    ],
+    "hobbies": [
+      "Programação",
+      "Games",
+      "Yoga"
+    ]
+  },
+  {
+    "id": 83,
+    "nome": "Caio Sousa",
+    "foto": "https://randomuser.me/api/portraits/men/2.jpg",
+    "cargo": "UX/UI Designer",
+    "resumo": "Profissional especializado em ux/ui designer com mais de 8 anos de experiência no mercado de design.",
+    "localizacao": "Goiânia/GO",
+    "area": "Design",
+    "habilidadesTecnicas": [
+      "Node.js",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "softSkills": [
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança",
+      "Resolução de problemas"
+    ],
+    "experiencias": [
+      {
+        "empresa": "QualityFirst",
+        "cargo": "UX/UI Designer Senior",
+        "inicio": "2023-07",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em design"
+      },
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "UX/UI Designer",
+        "inicio": "20111-07",
+        "fim": "2022-07",
+        "descricao": "Experiência prática em design"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "UFMG",
+        "ano": 2018
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - UX/UI",
+        "link": "https://github.com/projeto-83"
+      },
+      {
+        "titulo": "Plataforma Design",
+        "link": "https://exemplo-83.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação UX/UI",
+      "Profissional Certificado",
+      "Especialista em Design"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      }
+    ],
+    "areaInteresses": [
+      "UX Design",
+      "Growth Hacking",
+      "Blockchain"
+    ],
+    "hobbies": [
+      "Games",
+      "Yoga",
+      "Viagens"
+    ]
+  },
+  {
+    "id": 84,
+    "nome": "Rosa Teixeira",
+    "foto": "https://randomuser.me/api/portraits/women/8.jpg",
+    "cargo": "Data Scientist",
+    "resumo": "Profissional especializado em data scientist com mais de 9 anos de experiência no mercado de dados.",
+    "localizacao": "Belém/PA",
+    "area": "Dados",
+    "habilidadesTecnicas": [
+      "PostgreSQL",
+      "MongoDB",
+      "Figma",
+      "GitHub",
+      "TypeScript"
+    ],
+    "softSkills": [
+      "Liderança",
+      "Resolução de problemas",
+      "Trabalho em equipe",
+      "Criatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "ConsultBiz",
+        "cargo": "Data Scientist Senior",
+        "inicio": "2022-08",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em dados"
+      },
+      {
+        "empresa": "FutureTech",
+        "cargo": "Data Scientist",
+        "inicio": "2018-08",
+        "fim": "2021-08",
+        "descricao": "Experiência prática em dados"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "USP",
+        "ano": 2019
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Data",
+        "link": "https://github.com/projeto-84"
+      },
+      {
+        "titulo": "Plataforma Dados",
+        "link": "https://exemplo-84.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Data",
+      "Profissional Certificado",
+      "Especialista em Dados"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Blockchain",
+      "IoT",
+      "Big Data"
+    ],
+    "hobbies": [
+      "Yoga",
+      "Viagens",
+      "Fotografia"
+    ]
+  },
+  {
+    "id": 85,
+    "nome": "Hugo Silva",
+    "foto": "https://randomuser.me/api/portraits/men/3.jpg",
+    "cargo": "Marketing Digital",
+    "resumo": "Profissional especializado em marketing digital com mais de 10 anos de experiência no mercado de marketing.",
+    "localizacao": "São Paulo/SP",
+    "area": "Marketing",
+    "habilidadesTecnicas": [
+      "GitHub",
+      "TypeScript",
+      "SQL",
+      "Java",
+      "C++"
+    ],
+    "softSkills": [
+      "Trabalho em equipe",
+      "Criatividade",
+      "Flexibilidade",
+      "Foco"
+    ],
+    "experiencias": [
+      {
+        "empresa": "FutureTech",
+        "cargo": "Marketing Digital Senior",
+        "inicio": "2023-09",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em marketing"
+      },
+      {
+        "empresa": "VisionaryX",
+        "cargo": "Marketing Digital",
+        "inicio": "2019-09",
+        "fim": "2022-09",
+        "descricao": "Experiência prática em marketing"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "UFRJ",
+        "ano": 2020
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Marketing",
+        "link": "https://github.com/projeto-85"
+      },
+      {
+        "titulo": "Plataforma Marketing",
+        "link": "https://exemplo-85.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Marketing",
+      "Profissional Certificado",
+      "Especialista em Marketing"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "Segurança",
+      "Big Data",
+      "Arquitetura de Sistemas"
+    ],
+    "hobbies": [
+      "Viagens",
+      "Fotografia",
+      "Música"
+    ]
+  },
+  {
+    "id": 86,
+    "nome": "Rafael Santos",
+    "foto": "https://randomuser.me/api/portraits/men/4.jpg",
+    "cargo": "DevOps Engineer",
+    "resumo": "Profissional especializado em devops engineer com mais de 11 anos de experiência no mercado de infraestrutura.",
+    "localizacao": "Rio de Janeiro/RJ",
+    "area": "Infraestrutura",
+    "habilidadesTecnicas": [
+      "Java",
+      "C++",
+      "PHP",
+      "Vue.js",
+      "Angular"
+    ],
+    "softSkills": [
+      "Flexibilidade",
+      "Foco",
+      "Empatia",
+      "Proatividade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "VisionaryX",
+        "cargo": "DevOps Engineer Senior",
+        "inicio": "2022-10",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em infraestrutura"
+      },
+      {
+        "empresa": "CodeLabs",
+        "cargo": "DevOps Engineer",
+        "inicio": "20110-10",
+        "fim": "2021-10",
+        "descricao": "Experiência prática em infraestrutura"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Administração",
+        "instituicao": "UNICAMP",
+        "ano": 2021
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - DevOps",
+        "link": "https://github.com/projeto-86"
+      },
+      {
+        "titulo": "Plataforma Infraestrutura",
+        "link": "https://exemplo-86.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação DevOps",
+      "Profissional Certificado",
+      "Especialista em Infraestrutura"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Microservices",
+      "GraphQL",
+      "CI/CD"
+    ],
+    "hobbies": [
+      "Fotografia",
+      "Música",
+      "Futebol"
+    ]
+  },
+  {
+    "id": 87,
+    "nome": "Isabela Oliveira",
+    "foto": "https://randomuser.me/api/portraits/women/9.jpg",
+    "cargo": "Frontend Developer",
+    "resumo": "Profissional especializado em frontend developer com mais de 12 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Belo Horizonte/MG",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "Vue.js",
+      "Angular",
+      "Spring Boot",
+      "Django",
+      "FastAPI"
+    ],
+    "softSkills": [
+      "Empatia",
+      "Proatividade",
+      "Paciência",
+      "Adaptabilidade"
+    ],
+    "experiencias": [
+      {
+        "empresa": "CodeLabs",
+        "cargo": "Frontend Developer Senior",
+        "inicio": "2023-11",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "DigitalHub",
+        "cargo": "Frontend Developer",
+        "inicio": "20111-11",
+        "fim": "2022-11",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Design",
+        "instituicao": "PUC",
+        "ano": 2022
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Frontend",
+        "link": "https://github.com/projeto-87"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-87.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Frontend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Fluente"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Avançado"
+      }
+    ],
+    "areaInteresses": [
+      "Arquitetura de Sistemas",
+      "Otimização de Performance",
+      "DevOps"
+    ],
+    "hobbies": [
+      "Música",
+      "Futebol",
+      "Ciência"
+    ]
+  },
+  {
+    "id": 88,
+    "nome": "Gustavo Costa",
+    "foto": "https://randomuser.me/api/portraits/men/5.jpg",
+    "cargo": "QA Engineer",
+    "resumo": "Profissional especializado em qa engineer com mais de 13 anos de experiência no mercado de qualidade.",
+    "localizacao": "Porto Alegre/RS",
+    "area": "Qualidade",
+    "habilidadesTecnicas": [
+      "Django",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Kubernetes"
+    ],
+    "softSkills": [
+      "Paciência",
+      "Adaptabilidade",
+      "Pensamento crítico",
+      "Organização"
+    ],
+    "experiencias": [
+      {
+        "empresa": "DigitalHub",
+        "cargo": "QA Engineer Senior",
+        "inicio": "2022-01",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em qualidade"
+      },
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "QA Engineer",
+        "inicio": "2018-01",
+        "fim": "2021-01",
+        "descricao": "Experiência prática em qualidade"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Ciência de Dados",
+        "instituicao": "ITA",
+        "ano": 2015
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - QA",
+        "link": "https://github.com/projeto-88"
+      },
+      {
+        "titulo": "Plataforma Qualidade",
+        "link": "https://exemplo-88.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação QA",
+      "Profissional Certificado",
+      "Especialista em Qualidade"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Básico"
+      }
+    ],
+    "areaInteresses": [
+      "Testing",
+      "CI/CD",
+      "Growth Hacking"
+    ],
+    "hobbies": [
+      "Futebol",
+      "Ciência",
+      "Culinária"
+    ]
+  },
+  {
+    "id": 89,
+    "nome": "Fernanda Ferreira",
+    "foto": "https://randomuser.me/api/portraits/women/10.jpg",
+    "cargo": "Business Analyst",
+    "resumo": "Profissional especializado em business analyst com mais de 14 anos de experiência no mercado de gestão.",
+    "localizacao": "Curitiba/PR",
+    "area": "Gestão",
+    "habilidadesTecnicas": [
+      "RabbitMQ",
+      "Kubernetes",
+      "Terraform",
+      "GraphQL",
+      "REST API"
+    ],
+    "softSkills": [
+      "Pensamento crítico",
+      "Organização",
+      "Negociação",
+      "Visão estratégica"
+    ],
+    "experiencias": [
+      {
+        "empresa": "InnovateCorp",
+        "cargo": "Business Analyst Senior",
+        "inicio": "2023-02",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em gestão"
+      },
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Business Analyst",
+        "inicio": "2019-02",
+        "fim": "2022-02",
+        "descricao": "Experiência prática em gestão"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Análise de Sistemas",
+        "instituicao": "UFMG",
+        "ano": 2016
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Business",
+        "link": "https://github.com/projeto-89"
+      },
+      {
+        "titulo": "Plataforma Gestão",
+        "link": "https://exemplo-89.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Business",
+      "Profissional Certificado",
+      "Especialista em Gestão"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "IA",
+      "Cloud Computing",
+      "Segurança"
+    ],
+    "hobbies": [
+      "Ciência",
+      "Culinária",
+      "Filmes"
+    ]
+  },
+  {
+    "id": 90,
+    "nome": "Ricardo Mendes",
+    "foto": "https://randomuser.me/api/portraits/men/71.jpg",
+    "cargo": "Backend Developer",
+    "resumo": "Profissional especializado em backend developer com mais de 5 anos de experiência no mercado de desenvolvimento.",
+    "localizacao": "Brasília/DF",
+    "area": "Desenvolvimento",
+    "habilidadesTecnicas": [
+      "GraphQL",
+      "REST API",
+      "Microservices",
+      "Python",
+      "JavaScript"
+    ],
+    "softSkills": [
+      "Negociação",
+      "Visão estratégica",
+      "Comunicação",
+      "Liderança"
+    ],
+    "experiencias": [
+      {
+        "empresa": "StrategyHub",
+        "cargo": "Backend Developer Senior",
+        "inicio": "2022-03",
+        "fim": "Atual",
+        "descricao": "Desenvolvimento e liderança de projetos inovadores em desenvolvimento"
+      },
+      {
+        "empresa": "TechCorp",
+        "cargo": "Backend Developer",
+        "inicio": "20110-03",
+        "fim": "2021-03",
+        "descricao": "Experiência prática em desenvolvimento"
+      }
+    ],
+    "formacao": [
+      {
+        "curso": "Engenharia de Software",
+        "instituicao": "USP",
+        "ano": 2017
+      }
+    ],
+    "projetos": [
+      {
+        "titulo": "Projeto Inovador - Backend",
+        "link": "https://github.com/projeto-90"
+      },
+      {
+        "titulo": "Plataforma Desenvolvimento",
+        "link": "https://exemplo-90.com"
+      }
+    ],
+    "certificacoes": [
+      "Certificação Backend",
+      "Profissional Certificado",
+      "Especialista em Desenvolvimento"
+    ],
+    "idiomas": [
+      {
+        "idioma": "Português",
+        "nivel": "Nativo"
+      },
+      {
+        "idioma": "Inglês",
+        "nivel": "Avançado"
+      },
+      {
+        "idioma": "Espanhol",
+        "nivel": "Intermediário"
+      }
+    ],
+    "areaInteresses": [
+      "DevOps",
+      "Machine Learning",
+      "GraphQL"
+    ],
+    "hobbies": [
+      "Culinária",
+      "Filmes",
+      "Podcasts"
+    ]
+  }
+]
