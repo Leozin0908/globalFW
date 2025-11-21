@@ -20,3 +20,4 @@ git clone https://github.com/Leozin0908/globalFW.git
 cd globalFW
 npm install
 npm start
+npm run dev
