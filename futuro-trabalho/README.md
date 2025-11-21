@@ -15,3 +15,6 @@ Não Possuem.
 
 
 3 - Instalação do projeto, passo-a-passo.
+
+git clone https://github.com/Leozin0908/globalFW.git
+cd globalFW
